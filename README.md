@@ -1,4 +1,11 @@
 # ROS 2 Robotic Arm: URDF, Gazebo Simulation & Hardware Control
+Team Members
+
+[Mohamed Al-Shafie Siddig] - ID: [ا8510]
+
+[Yehia mohamed ansary] - ID: [10477]
+
+[Abdelrahman Mahmoud samy] - ID: [10460]
 
 Complete ROS 2 workspace for a 4-DOF robotic arm featuring URDF modelling, synchronized Gazebo (gz sim / Ignition Gazebo 6) and RViz2 simulation, a Python trajectory publisher, a Tkinter GUI slider controller, and a USB Serial hardware bridge driving real servo motors via Arduino Uno.
 
